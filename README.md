@@ -34,6 +34,7 @@ Instant, browser-based generators you can use without an account.
 - [PlumeLark Free Pinterest & Etsy Tools](https://plumelark.com/tools) — Hashtag, pin title, description, keyword, board-name and alt-text generators, plus Etsy tag & title generators and a pin-idea generator. Live character counters against Pinterest's limits.
 - [Pinterest Trends](https://trends.pinterest.com) — Pinterest's own free trend explorer for seasonal and rising search terms.
 - [Pinterest Predicts](https://www.pinterest.com/pin/predicts/) — Pinterest's annual trend forecast, useful for planning seasonal content.
+- [Text Tool Shed Character Counter](https://texttoolshed.com/character-counter/) — Check the length of a draft pin title, description or shop listing before pasting it into the destination.
 
 ## Etsy SEO Tools
 
